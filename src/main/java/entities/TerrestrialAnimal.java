@@ -1,6 +1,6 @@
 package entities;
 
-public class TerrestrialAnimal extends Animal {
+public class TerrestrialAnimal extends Animal implements Omnivore<Food> {
 
         protected int nbrLegs;
         public TerrestrialAnimal(String family, String name, int age, boolean isMammal,int nbLegs){
@@ -15,6 +15,22 @@ public class TerrestrialAnimal extends Animal {
 
 
     }
+    public void eatPlant(Food plant) {
+
+        System.out.println("terrestrial animal eats " + plant);
+
+
+
+        }
+
+    public void eatPlantAndMeat(Food food) {
+
+
+        System.out.println(" terrestrial animal eats " + food);
+
+
+
+        }
 
 
 }
